@@ -1,6 +1,6 @@
 {
   "name": "glowjack",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "license": "CAL-1.0",
   "main": "./out/main/index.js",
   "scripts": {
@@ -20,7 +20,8 @@
     "build:mac-arm64": "yarn build && electron-builder --mac --arm64 --config",
     "build:mac-x64": "yarn build && electron-builder --mac --x64 --config",
     "build:linux": "yarn build && electron-builder --linux --config",
-    "lint": "eslint ."
+    "lint": "eslint .",
+    "pack:linux": "node ./scripts/pack-linux.js"
   },
   "dependencies": {
     "@electron-toolkit/preload": "^3.0.2",
