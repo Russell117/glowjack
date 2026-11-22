@@ -1,0 +1,66 @@
+{
+  "phrases": [
+    {
+      "id": 0,
+      "key": "hi",
+      "text": "Hi!"
+    },
+    {
+      "id": 1,
+      "key": "hey",
+      "text": "Hey there!"
+    },
+    {
+      "id": 2,
+      "key": "thanks",
+      "text": "Thanks!"
+    },
+    {
+      "id": 3,
+      "key": "nice",
+      "text": "Nice one!"
+    },
+    {
+      "id": 4,
+      "key": "follow",
+      "text": "Follow me!"
+    },
+    {
+      "id": 5,
+      "key": "trade",
+      "text": "Wanna trade?"
+    },
+    {
+      "id": 6,
+      "key": "help",
+      "text": "Help!"
+    },
+    {
+      "id": 7,
+      "key": "bye",
+      "text": "Bye!"
+    },
+    {
+      "id": 8,
+      "key": "yes",
+      "text": "Yes."
+    },
+    {
+      "id": 9,
+      "key": "no",
+      "text": "No."
+    }
+  ],
+  "voices": [
+    {
+      "id": 0,
+      "key": "lessac",
+      "label": "Clear US"
+    },
+    {
+      "id": 1,
+      "key": "alan",
+      "label": "Clear UK"
+    }
+  ]
+}

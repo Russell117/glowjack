@@ -1,0 +1,17 @@
+manifest_version: '0'
+name: glowjack
+integrity:
+  network_seed: null
+  properties: null
+  zomes:
+  - name: glowjack_integrity
+    hash: null
+    path: ../../../target/wasm32-unknown-unknown/release/glowjack_integrity.wasm
+    dependencies: null
+coordinator:
+  zomes:
+  - name: glowjack
+    hash: null
+    path: ../../../target/wasm32-unknown-unknown/release/glowjack.wasm
+    dependencies:
+    - name: glowjack_integrity

@@ -1,0 +1,77 @@
+# Secrets and credentials — never commit these
+dev-creds.json
+**/dev-creds.json
+**/creds.json
+**/tokens.json
+**/*credentials*
+*.keystore
+**/.lair/
+**/lair-keystore/
+**/keystore/
+*.pem
+*.key
+*.secret
+.tbsecrets
+.env
+.env.*
+!.env.example
+
+# Holochain sandbox / conductor state
+.hc
+.hc_*
+.hc_live_*
+**/.sandbox/
+sandbox/
+*.sqlite
+*.sqlite3
+
+# Dependencies and build output
+node_modules/
+**/node_modules/
+target/
+dist/
+**/dist/
+out/
+build/
+result
+.direnv/
+ui/dist/
+ui/dist.zip
+
+# Bundles and packages (attach to GitHub Releases, do not commit)
+*.dna
+*.happ
+*.webhapp
+*.AppImage
+*.deb
+*.rpm
+*.snap
+*.dmg
+*.exe
+workdir/*.happ
+workdir/*.webhapp
+dnas/*/workdir/*.dna
+
+# Kangaroo wrapper generated / downloaded files
+kangaroo/node_modules/
+kangaroo/node_modules
+kangaroo/dist/
+kangaroo/out/
+kangaroo/build/
+kangaroo/resources/
+kangaroo/pouch/*.webhapp
+kangaroo/electron-builder.yml
+
+# Local verification shots and scratch audio
+shots/
+_wav/
+*.log
+
+# Editor / OS
+.DS_Store
+Thumbs.db
+*.swp
+*~
+.idea/
+.vscode/
+/kangaroo/.github/

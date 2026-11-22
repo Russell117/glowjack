@@ -1,0 +1,14 @@
+# hdk 0.7 pulls getrandom 0.3. Zomes have no OS entropy source.
+# Holochain supplies the custom backend inside the guest.
+# rustc 1.96+ wasm-ld reports host calls as errors unless they are
+# turned into imports. The conductor provides every `__hc__` function.
+[target.wasm32-unknown-unknown]
+rustflags = [
+  "--cfg", "getrandom_backend=\"custom\"",
+  "-C", "link-arg=--import-undefined",
+]
+
+[profile.release]
+opt-level = "z"
+lto = true
+codegen-units = 1

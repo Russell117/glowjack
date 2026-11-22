@@ -1,0 +1,45 @@
+appId: ____PLACEHOLDER____
+productName: ____PLACEHOLDER____
+directories:
+  buildResources: build
+files:
+  - resources
+  - out
+  - kangaroo.config.ts
+asarUnpack:
+  - resources/**
+# afterSign: scripts/notarize.js
+win:
+  executableName: ____PLACEHOLDER____
+nsis:
+  artifactName: ${name}-${version}-setup.${ext}
+  shortcutName: ${productName}
+  uninstallDisplayName: ${productName}
+  createDesktopShortcut: always
+mac:
+  entitlementsInherit: build/entitlements.mac.plist
+  # Uncomment selectively for your application's purposes
+  # extendInfo:
+  # - NSCameraUsageDescription: Application requests access to the device's camera.
+  # - NSMicrophoneUsageDescription: Application requests access to the device's microphone.
+  # - NSDocumentsFolderUsageDescription: Application requests access to the user's Documents folder.
+  # - NSDownloadsFolderUsageDescription: Application requests access to the user's Downloads folder.
+  notarize: false
+dmg:
+  artifactName: ${name}-${version}-${arch}.${ext}
+linux:
+  target:
+    - AppImage
+    - deb
+    # - snap
+  maintainer: Glowjack <glowjack@localhost>
+  executableName: glowjack
+  synopsis: Glowjack
+  description: Glowjack — a neon city on Holochain. In-game HoloFuel is play currency only.
+  category: Utility
+appImage:
+  artifactName: ${name}-${version}.${ext}
+npmRebuild: false
+# publish:
+#   provider: generic
+#   url: https://example.com/auto-updates
