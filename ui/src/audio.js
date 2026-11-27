@@ -32,7 +32,6 @@ const TRACKS = {
 };
 
 const SFX_SRC = {
-  rain: "./sfx/rain.ogg",
   traffic: "./sfx/traffic.ogg",
   neon: "./sfx/neon.ogg",
   crowd: "./sfx/crowd.ogg",
@@ -56,20 +55,20 @@ const MUSIC_SOURCES = [
 ];
 
 const AMBIENT = {
-  street: [["rain", 0.38], ["traffic", 0.28], ["neon", 0.16]],
-  alley: [["rain", 0.32], ["steam", 0.28], ["neon", 0.18]],
+  street: [["traffic", 0.28], ["neon", 0.16]],
+  alley: [["steam", 0.28], ["neon", 0.18]],
   bar: [["crowd", 0.22], ["neon", 0.1]],
   club: [["crowd", 0.3], ["neon", 0.16]],
   backroom: [["crowd", 0.12], ["neon", 0.12]],
   tower: [["neon", 0.22], ["traffic", 0.08]],
-  stacks: [["traffic", 0.22], ["neon", 0.2], ["rain", 0.18]],
+  stacks: [["traffic", 0.22], ["neon", 0.2]],
   hotel: [["crowd", 0.08], ["neon", 0.06]],
   valehall: [["neon", 0.08]],
   valeroom: [["neon", 0.06]],
   valebath: [["steam", 0.22], ["neon", 0.08]],
-  valemaze: [["rain", 0.16], ["neon", 0.05]],
+  valemaze: [["neon", 0.05]],
   hideout: [["neon", 0.12]],
-  shore: [["rain", 0.22], ["neon", 0.16]],
+  shore: [["neon", 0.16]],
   lattice: [["neon", 0.28]],
   storey13: [["neon", 0.14]],
   cafe37: [["crowd", 0.16]],

@@ -6,7 +6,11 @@ This is not named after anyone. It is not a clone of a licensed game. All charac
 
 **HoloFuel (HF) in Glowjack is in-game play currency only.** It is recorded on this game's own Holochain DHT. It has **no connection** to real HoloFuel, HOT, Unyt, wallets, or any real-money transactions. The Holo-Bar old-timer (Linka) and the in-game terminals will also tell you this.
 
-## v0.1.0 status
+## v0.1.2
+
+- Removed the looping rain ambience (the rain sound effect and the code that mixed it into street, alley, stacks, shore and Hotel Vale). Visual rain on the street is unchanged. Music, including the Rain Circuit bed, and all other sound effects stay.
+
+## Status (v0.1.2)
 
 Please read this before you install or host a copy:
 
@@ -43,13 +47,13 @@ Player songs exist only on in-game floppy disks. There is no MIDI export.
 
 ## Play a packaged build
 
-From the GitHub **v0.1.0** release, download one of:
+From the GitHub **v0.1.2** release, download one of:
 
-- `glowjack-0.1.0.AppImage` — Linux AppImage
-- `glowjack_0.1.0_amd64.deb` — Debian/Ubuntu package
+- `glowjack-0.1.2.AppImage` — Linux AppImage
+- `glowjack_0.1.2_amd64.deb` — Debian/Ubuntu package
 - `glowjack.webhapp` — Holochain webhapp (happ + UI) if you already run a conductor
 
-Make the AppImage executable (`chmod +x glowjack-0.1.0.AppImage`) and run it. The first launch will provision a local conductor.
+Make the AppImage executable (`chmod +x glowjack-0.1.2.AppImage`) and run it. The first launch will provision a local conductor.
 
 ## How two people play (same machine, for testing)
 
